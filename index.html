@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Datla Sri Harshith Varma — DevOps Engineer, Cloud Architect, and Subject Matter Expert at Scaler. Specializing in CI/CD, Kubernetes, AWS, and Infrastructure as Code.">
+    <meta name="keywords" content="DevOps, Cloud Engineer, Kubernetes, AWS, CI/CD, Harshith Varma, Portfolio, SRE, Scaler">
+    <meta name="author" content="Datla Sri Harshith Varma">
+    <title>Harshith Varma | DevOps Engineer & Cloud Architect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="nav-logo">&lt;</span>
+            <span class="nav-name">harshith</span>
+            <span class="nav-logo">/&gt;</span>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting">
+                    <span class="greeting-wave">👋</span>
+                    <span class="greeting-text">Hello, World!</span>
+                </div>
+                <h1 class="hero-name">
+                    <span class="name-line">Datla Sri</span>
+                    <span class="name-highlight">Harshith Varma</span>
+                </h1>
+                <div class="hero-terminal">
+                    <div class="terminal-bar">
+                        <div class="terminal-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <span class="terminal-title">harshith@devops:~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="terminal-prompt">$</span>
+                            <span class="terminal-command" id="typingText"></span>
+                            <span class="terminal-cursor">▊</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="hero-subtitle">DevOps Engineer • Cloud Architect • SRE Enthusiast</p>
+                <div class="hero-badges">
+                    <span class="badge badge-scaler">
+                        <span class="badge-pulse"></span>
+                        Currently @ Scaler — DevOps SME
+                    </span>
+                    <span class="badge badge-open">Open to Opportunities</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get In Touch</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <span>View Projects</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-border">
+                        <img src="profile.jpg" alt="Harshith Varma" class="hero-image" id="profileImage">
+                    </div>
+                    <div class="floating-badge fb-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <span>AWS Certified</span>
+                    </div>
+                    <div class="floating-badge fb-2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        <span>K8s Expert</span>
+                    </div>
+                    <div class="floating-badge fb-3">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        <span>CI/CD Pro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text">
+                        I'm a <strong>DevOps Engineer</strong> and <strong>Cloud Architect</strong> passionate about building robust, 
+                        scalable infrastructure and automating everything in sight. With deep expertise in 
+                        <strong>AWS, Kubernetes, Docker, and CI/CD pipelines</strong>, I bridge the gap between development and operations.
+                    </p>
+                    <p class="about-text">
+                        Currently serving as a <strong>DevOps Subject Matter Expert (SME) at Scaler</strong>, where I craft 
+                        complex MCQ questions, Linux-based hands-on labs, and production-level problem scenarios that challenge 
+                        and upskill thousands of aspiring engineers. I design real-world troubleshooting scenarios covering 
+                        containerization, orchestration, CI/CD workflows, and cloud infrastructure.
+                    </p>
+                    <p class="about-text">
+                        I believe in the philosophy of <em>"Automate once, benefit forever"</em> — and I bring that mindset 
+                        to every project I touch. I also write about DevOps, cloud, and infrastructure on my 
+                        <a href="https://github.com/varma1316" target="_blank" rel="noopener" class="inline-link">GitHub Blog</a>.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="9000">$0</span>
+                            <span class="stat-label">AWS Cost Saved</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="50">0%</span>
+                            <span class="stat-label">Docker Image Reduction</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="70">0%</span>
+                            <span class="stat-label">Observability Cost Cut</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">Days of DevOps</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                            <h3>Education</h3>
+                        </div>
+                        <p class="info-degree">B.Tech in Computer Science & Engineering</p>
+                        <p class="info-school">Lovely Professional University, Punjab</p>
+                        <p class="info-meta">CGPA: 8.48/10.0 • Graduating Jun 2026</p>
+                    </div>
+                    <div class="info-card highlight-card">
+                        <div class="info-card-header">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            <h3>Current Role</h3>
+                        </div>
+                        <p class="info-role">DevOps SME @ Scaler</p>
+                        <p class="info-description">Creating complex MCQs, Linux hands-on labs, and production-level troubleshooting problems for aspiring DevOps engineers.</p>
+                        <div class="role-tags">
+                            <span class="role-tag">MCQ Design</span>
+                            <span class="role-tag">Linux Labs</span>
+                            <span class="role-tag">Production Problems</span>
+                            <span class="role-tag">Content Creation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-dark" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;experience&gt;</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <!-- Scaler -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker active-marker">
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-card current-role-card">
+                        <div class="timeline-card-header">
+                            <div>
+                                <h3 class="timeline-role">DevOps Subject Matter Expert</h3>
+                                <p class="timeline-company">Scaler</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date">Present</span>
+                                <span class="timeline-badge-active">● Active</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Designing <strong>complex MCQ questions</strong> covering Docker, Kubernetes, CI/CD, Linux, and cloud infrastructure topics</li>
+                            <li>Building <strong>interactive Linux hands-on labs</strong> with real-world scenarios for practical learning</li>
+                            <li>Creating <strong>production-level problem statements</strong> simulating real DevOps challenges in container orchestration, monitoring, and deployment</li>
+                            <li>Mentoring and upskilling thousands of aspiring DevOps engineers through carefully crafted content</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Content Design</span>
+                            <span>Linux Labs</span>
+                            <span>MCQ Creation</span>
+                            <span>DevOps Training</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FloBiz -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <div>
+                                <h3 class="timeline-role">DevOps Engineer</h3>
+                                <p class="timeline-company">FloBiz (MyBillBook)</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date">Dec 2025 – Jun 2026</span>
+                                <span class="timeline-location">Remote, India</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Redesigned the <strong>AWS WAF logging pipeline</strong> from CloudWatch to Firehose + Amazon S3, achieving significant cost savings</li>
+                            <li>Provisioned AWS infrastructure and automated <strong>CI/CD pipelines</strong> for frontend and backend microservices</li>
+                            <li>Implemented monitoring and alerting using <strong>Prometheus, Grafana, and Slack</strong> integrations</li>
+                            <li>Optimized Docker images through multi-stage builds, reducing image size by <strong>50%</strong></li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>AWS</span>
+                            <span>CI/CD</span>
+                            <span>Docker</span>
+                            <span>Prometheus</span>
+                            <span>Grafana</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wipro -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <div>
+                                <h3 class="timeline-role">Project Intern</h3>
+                                <p class="timeline-company">Wipro</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date">Jun 2024 – Jul 2024</span>
+                                <span class="timeline-location">Hyderabad, India</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Developed modular and reusable frontend components using <strong>Angular</strong></li>
+                            <li>Contributed to application migration using <strong>Python 2.x and Python 3.x</strong>, participating in Agile sprints and code reviews</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Angular</span>
+                            <span>Python</span>
+                            <span>Agile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">Tech Arsenal</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up">
+                    <div class="skill-cat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <h3 class="skill-cat-title">Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">Python</div>
+                        <div class="skill-pill">C++</div>
+                        <div class="skill-pill">JavaScript</div>
+                        <div class="skill-pill">Shell Scripting</div>
+                        <div class="skill-pill">HTML/CSS</div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-delay="100">
+                    <div class="skill-cat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                    </div>
+                    <h3 class="skill-cat-title">Cloud & AWS</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">EC2</div>
+                        <div class="skill-pill">S3</div>
+                        <div class="skill-pill">EKS</div>
+                        <div class="skill-pill">CloudFront</div>
+                        <div class="skill-pill">CloudWatch</div>
+                        <div class="skill-pill">IAM</div>
+                        <div class="skill-pill">Lambda</div>
+                        <div class="skill-pill">Firehose</div>
+                        <div class="skill-pill">ELB</div>
+                        <div class="skill-pill">GCP</div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-delay="200">
+                    <div class="skill-cat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 6v6m11-7h-6m-6 0H1m16.5-6.5l-4.24 4.24M10.74 13.26L6.5 17.5m11-11l-4.24 4.24M10.74 10.74L6.5 6.5"/></svg>
+                    </div>
+                    <h3 class="skill-cat-title">DevOps Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">Docker</div>
+                        <div class="skill-pill">Kubernetes</div>
+                        <div class="skill-pill">Jenkins</div>
+                        <div class="skill-pill">GitHub Actions</div>
+                        <div class="skill-pill">Terraform</div>
+                        <div class="skill-pill">Ansible</div>
+                        <div class="skill-pill">Git</div>
+                        <div class="skill-pill">Linux</div>
+                        <div class="skill-pill">Argo CD</div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-delay="300">
+                    <div class="skill-cat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                    </div>
+                    <h3 class="skill-cat-title">Observability</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">Prometheus</div>
+                        <div class="skill-pill">Grafana</div>
+                        <div class="skill-pill">Loki</div>
+                        <div class="skill-pill">Promtail</div>
+                        <div class="skill-pill">Vector.dev</div>
+                        <div class="skill-pill">Grafana K6</div>
+                    </div>
+                </div>
+                <div class="skill-category full-width" data-aos="fade-up" data-delay="400">
+                    <div class="skill-cat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    </div>
+                    <h3 class="skill-cat-title">Concepts & Practices</h3>
+                    <div class="skill-items">
+                        <div class="skill-pill">DevOps</div>
+                        <div class="skill-pill">SRE</div>
+                        <div class="skill-pill">FinOps</div>
+                        <div class="skill-pill">Cloud Security</div>
+                        <div class="skill-pill">Infrastructure as Code</div>
+                        <div class="skill-pill">GitOps</div>
+                        <div class="skill-pill">CI/CD</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-dark" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;projects&gt;</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"/></svg>
+                        </div>
+                        <span class="project-date">Nov 2025</span>
+                    </div>
+                    <h3 class="project-title">Automated CI/CD Pipeline with Kubernetes & Monitoring</h3>
+                    <p class="project-description">
+                        End-to-end GitOps-based CI/CD workflow with real-time observability for Kubernetes workloads.
+                    </p>
+                    <ul class="project-highlights">
+                        <li>Engineered a <strong>GitOps-based CI/CD workflow</strong> using Jenkins, Argo CD, and Kubernetes for seamless build, test, and release automation</li>
+                        <li>Integrated <strong>Argo Image Updater</strong> with Ansible to synchronize container image versions across environments</li>
+                        <li>Established end-to-end observability using <strong>Prometheus and Grafana</strong> for real-time metrics and alerting</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Jenkins</span>
+                        <span>Argo CD</span>
+                        <span>Kubernetes</span>
+                        <span>Docker</span>
+                        <span>Ansible</span>
+                        <span>Prometheus</span>
+                        <span>Grafana</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-delay="150">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <span class="project-date">Sep 2025</span>
+                    </div>
+                    <h3 class="project-title">DevOps Automation Suite</h3>
+                    <p class="project-description">
+                        Comprehensive automation platform integrating GitHub, Jira, Jenkins, and AWS for streamlined DevOps workflows.
+                    </p>
+                    <ul class="project-highlights">
+                        <li>Built a Python-based integration between <strong>GitHub and Jira APIs</strong> for automatic issue ticket generation</li>
+                        <li>Provisioned containerized <strong>Jenkins agents</strong> with Docker for isolated, reproducible CI environments</li>
+                        <li>Leveraged <strong>AWS Spot Instances</strong> and Kubernetes resource cleanup to lower infrastructure costs by <strong>50%</strong></li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>Jenkins</span>
+                        <span>AWS</span>
+                        <span>GitHub API</span>
+                        <span>Jira API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section class="section" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;achievements&gt;</span>
+                <h2 class="section-title">Achievements & Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievements-column">
+                    <h3 class="column-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        Key Achievements
+                    </h3>
+                    <div class="achievement-cards">
+                        <div class="achievement-card" data-aos="fade-right">
+                            <div class="achievement-icon cost">$</div>
+                            <div class="achievement-content">
+                                <h4>Reduced AWS CloudWatch Costs by $9,000+</h4>
+                                <p>Through logging optimization and centralized log management at FloBiz</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card" data-aos="fade-right" data-delay="100">
+                            <div class="achievement-icon infra">☸</div>
+                            <div class="achievement-content">
+                                <h4>70% Observability Cost Reduction</h4>
+                                <p>Designed a Kubernetes logging solution using Vector.dev</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card" data-aos="fade-right" data-delay="200">
+                            <div class="achievement-icon challenge">🔥</div>
+                            <div class="achievement-content">
+                                <h4>100 Days of DevOps Challenge</h4>
+                                <p>Completed hands-on experience with modern DevOps tools daily</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="certifications-column">
+                    <h3 class="column-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+                        Certifications
+                    </h3>
+                    <div class="cert-list">
+                        <div class="cert-item" data-aos="fade-left">
+                            <div class="cert-badge">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <span class="cert-name">Docker</span>
+                                <span class="cert-issuer">KodeKloud | Hands-on Labs</span>
+                            </div>
+                        </div>
+                        <div class="cert-item" data-aos="fade-left" data-delay="50">
+                            <div class="cert-badge">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <span class="cert-name">Architecting Solutions on AWS</span>
+                                <span class="cert-issuer">Coursera</span>
+                            </div>
+                        </div>
+                        <div class="cert-item" data-aos="fade-left" data-delay="100">
+                            <div class="cert-badge">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <span class="cert-name">Kubernetes for Absolute Beginners</span>
+                                <span class="cert-issuer">KodeKloud | Hands-on Labs</span>
+                            </div>
+                        </div>
+                        <div class="cert-item" data-aos="fade-left" data-delay="150">
+                            <div class="cert-badge">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <span class="cert-name">DevOps Culture and Mindset</span>
+                                <span class="cert-issuer">Coursera</span>
+                            </div>
+                        </div>
+                        <div class="cert-item" data-aos="fade-left" data-delay="200">
+                            <div class="cert-badge">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <span class="cert-name">Cloud Computing</span>
+                                <span class="cert-issuer">NPTEL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-terminal">
+                    <div class="terminal-bar">
+                        <div class="terminal-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <span class="terminal-title">contact-info.sh</span>
+                    </div>
+                    <div class="terminal-body contact-terminal-body">
+                        <div class="terminal-line">
+                            <span class="terminal-prompt">$</span>
+                            <span class="terminal-text">cat contact_info.json</span>
+                        </div>
+                        <div class="terminal-output">
+                            <pre>{
+  "name": "Datla Sri Harshith Varma",
+  "email": "varmaharshith77@gmail.com",
+  "phone": "+91-9346613811",
+  "location": "India",
+  "status": "Open to opportunities 🚀"
+}</pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:varmaharshith77@gmail.com" class="contact-card" id="contact-email">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">varmaharshith77@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/harshith-varma" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">linkedin.com/in/harshith-varma</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/varma1316" target="_blank" rel="noopener" class="contact-card" id="contact-github">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">github.com/varma1316</span>
+                        </div>
+                    </a>
+                    <a href="tel:+919346613811" class="contact-card" id="contact-phone">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">+91-9346613811</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/varma1316" target="_blank" rel="noopener" class="contact-card" id="contact-blog">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                        </div>
+                        <div class="contact-card-text">
+                            <span class="contact-label">Blog</span>
+                            <span class="contact-value">GitHub Blog</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <span class="footer-code">&lt;</span>
+                    by Harshith
+                    <span class="footer-code">/&gt;</span>
+                </p>
+                <p class="footer-copyright">© 2026 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
